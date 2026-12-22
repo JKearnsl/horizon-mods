@@ -54,7 +54,7 @@ RUTft2SHrHvrqYCENl8xSHs1UX2QkyUq74xsgFTLj2qNW2r9EoGCLuNolhF6mg4e0kV3BmPwDPrQ7znH
 trusted comment: timestamp:1797961317	file:voice_chat.hmod	hashed
 M2bRbBWV0unE3JVte0RECl4mz2RU+QLcyYIKfnQd/FX7dzPtR8ze6P5AM0fqrGxIe5oh5g2y7KJzY08bzT1lBg==
 """
-changelog = "Fixes 1.1.1 failing to build in Horizon Launcher: Cargo.lock now pins tokio 1.54.2 to match the prebuilt SDK's pinned dependency graph instead of resolving 1.55.0, and CI checks lock pins before release. No mod code changed since 1.1.1."
+changelog = "Replaces 1.1.1 with a package Horizon Launcher can install: the bundled dependency versions now match the pinned Horizon SDK. Everything else is the same as 1.1.1."
 
 [[versions]]
 version = "1.1.1"
