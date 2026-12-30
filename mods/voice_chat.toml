@@ -84,6 +84,20 @@ screenshots = [
 ]
 
 [[versions]]
+version = "1.1.4"
+published = "2026-12-30"
+game = "26.3"
+file = "voice_chat.hmod"
+sha256 = "c62b7dcab6c7b1b8a4bd806d746c389498880e9af3125a2dbb8c815d363d1020"
+signature = """
+untrusted comment: Voice Chat 1.1.4 package
+RUTft2SHrHvrqYwi9THRa3Kr5GMtA9sQU0hZnwrjlYAgJnYyhkzdPTQmad+cxVEChWt9VlK7dRXG/b6vo9mqjVLZhQQz7rsOcQc=
+trusted comment: timestamp:1798637244	file:voice_chat.hmod	hashed
+Uy5sD3d8XcNxlRVxO9B0gLTTXjKG1Fpy8GIYtUkQSVqpXf1M+wkvfYF9gBRBAGwH0edYwjrWB554VvZ4tPbvAQ==
+"""
+changelog = "Fixes microphone stuttering on devices that deliver audio in smaller or irregular chunks. Voice Chat now waits for a complete 20 ms audio frame before transmitting it instead of briefly interrupting the voice stream."
+
+[[versions]]
 version = "1.1.3"
 published = "2026-12-26"
 game = "26.3"
